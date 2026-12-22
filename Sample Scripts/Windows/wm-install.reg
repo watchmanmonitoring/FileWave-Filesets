@@ -19,7 +19,7 @@ Windows Registry Editor Version 5.00
 [HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\MonitoringClient]
 "ClientGroup"="ENTER_GROUP_NAME_HERE"
 
-; Auto Update is enabled by default. Set the following key to 0 to disable
+; Keeps automatic updates of the Monitoring Client on
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\MonitoringClient]
 "AutoUpdateEnabled"="1"
