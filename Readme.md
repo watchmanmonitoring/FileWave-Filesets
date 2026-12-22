@@ -5,7 +5,7 @@ This repo holds files which can be used to create a manageable set of FileWave F
 Primary goals are:  
  
  - Assigning each computer a Watchman Monitoring Group
- - Managing auto-update settings (on by default)
+ - Turning automatic updates back on where they were turned off (turning them off is no longer supported)
  - Managing various settings via FileSets
 
 Full details are at this support link:
